@@ -31,3 +31,8 @@ Cada experimento reúne componentes, funcionamento, relações matemáticas, evi
 O GitHub contém a documentação técnica; o gerenciamento acadêmico e as avaliações permanecem no Notion. Conversas completas, diário privado e dados pessoais não fazem parte deste portfólio. Antes de publicar imagens ou arquivos, verificar conteúdo visível e metadados em busca de informações confidenciais.
 
 Documentação inicial organizada em 30/11/2026. Esta é a data da documentação, não uma afirmação sobre a data de execução de cada experimento.
+
+
+### Complemento de 01/12/2026
+
+[09 — Circuitos DC: LED, potência, série, GND e divisor de tensão](experimentos/modulo-01-fundamentos/09-circuitos-dc-2026-12-01/README.md). Inclui cálculos corrigidos, valores de simulação relatados e dimensionamento do divisor sem carga. Validação final de 5 kΩ + 5 kΩ pendente.
