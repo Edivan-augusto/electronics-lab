@@ -11,9 +11,9 @@ Laboratório de estudos de eletrônica: fundamentos, simulações e documentaç�
 | 03 | [Lâmpadas em paralelo](experimentos/modulo-01-fundamentos/03-lampadas-paralelo/README.md) | Estudo mencionado; print não recuperado |
 | 04 | [LED, 470 Ω e fonte de 9 V](experimentos/modulo-01-fundamentos/04-led-470-ohms/README.md) | Um screenshot da simulação inspecionado e publicado |
 | 05 | [Variação da resistência do LED](experimentos/modulo-01-fundamentos/05-led-variacao-resistencia/README.md) | Relato e cálculos aproximados |
-| 06 | [LED com potenciômetro](experimentos/modulo-01-fundamentos/06-led-potenciometro/README.md) | Captura inspecionada; descrita no registro |
-| 07 | [Divisor de tensão](experimentos/modulo-01-fundamentos/07-divisor-tensao/README.md) | Leitura de 4,5 V visível na captura |
-| 08 | [Descarga de capacitor pelo LED](experimentos/modulo-01-fundamentos/08-capacitor-descarga-led/README.md) | Captura inspecionada; descrita no registro |
+| 06 | [LED com potenciômetro](experimentos/modulo-01-fundamentos/06-led-potenciometro/README.md) | Captura publicada (versão reduzida) |
+| 07 | [Divisor de tensão](experimentos/modulo-01-fundamentos/07-divisor-tensao/README.md) | Captura publicada; leitura de 4,5 V |
+| 08 | [Descarga de capacitor pelo LED](experimentos/modulo-01-fundamentos/08-capacitor-descarga-led/README.md) | Captura publicada (versão reduzida) |
 
 ## Como interpretar os registros
 
