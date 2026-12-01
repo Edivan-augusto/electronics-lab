@@ -10,6 +10,10 @@ Laboratório de estudos de eletrônica: fundamentos, simulações e documentaç�
 | 02 | [Lâmpadas em série](experimentos/modulo-01-fundamentos/02-lampadas-serie/README.md) | Estudo mencionado; print não recuperado |
 | 03 | [Lâmpadas em paralelo](experimentos/modulo-01-fundamentos/03-lampadas-paralelo/README.md) | Estudo mencionado; print não recuperado |
 | 04 | [LED, 470 Ω e fonte de 9 V](experimentos/modulo-01-fundamentos/04-led-470-ohms/README.md) | Um screenshot da simulação inspecionado e publicado |
+| 05 | [Variação da resistência do LED](experimentos/modulo-01-fundamentos/05-led-variacao-resistencia/README.md) | Relato e cálculos aproximados |
+| 06 | [LED com potenciômetro](experimentos/modulo-01-fundamentos/06-led-potenciometro/README.md) | Captura inspecionada; descrita no registro |
+| 07 | [Divisor de tensão](experimentos/modulo-01-fundamentos/07-divisor-tensao/README.md) | Leitura de 4,5 V visível na captura |
+| 08 | [Descarga de capacitor pelo LED](experimentos/modulo-01-fundamentos/08-capacitor-descarga-led/README.md) | Captura inspecionada; descrita no registro |
 
 ## Como interpretar os registros
 
@@ -18,7 +22,7 @@ Laboratório de estudos de eletrônica: fundamentos, simulações e documentaç�
 - **Calculado ou estimado:** resultado matemático com hipóteses explicitadas; não equivale a medição.
 - **Esperado:** previsão teórica a verificar no experimento.
 
-Os esquemas textuais são ilustrações didáticas. Não são arquivos exportados nem reprodução validada de screenshots indisponíveis. Não há teste físico documentado, medições numéricas verificadas ou arquivos originais de Falstad, LTspice e KiCad nesta versão.
+Os esquemas textuais são ilustrações didáticas. Não são arquivos exportados nem reprodução validada de screenshots indisponíveis. Não há teste físico documentado nem arquivos originais de Falstad, LTspice e KiCad nesta versão. Leituras visíveis nas capturas são identificadas em seus respectivos registros; estimativas não equivalem a medições.
 
 ## Organização e continuidade
 
